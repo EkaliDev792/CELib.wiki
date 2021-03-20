@@ -11,4 +11,10 @@ Voici les différentes fonctions pour le moment !
   - CELib.GetTextSize(text, font)
   - CELib.ServerInfo()
   - CELib.GetDateTime()
+
+- VGUI
+  - Frame : `local panel= vgui.Create("CELib.Frame")`
+    Utilitaire : `panel:SetShadowFrame(false)` , 
+
+
  
