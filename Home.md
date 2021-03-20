@@ -7,6 +7,7 @@ Voici les différentes fonctions pour le moment !
 - Utilitaires
   - CELib.GetPercentage(nombre, effectif)
   - CELib.GetFromPercentage(percentage, effectif)
+  - CELib:DrawBlur(pnl, intIntensity, intAmount)
   - CELib.GetTextSize(text, font)
   - CELib.ServerInfo()
   - CELib.GetDateTime()
