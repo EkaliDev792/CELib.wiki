@@ -9,4 +9,5 @@ Voici les différentes fonctions pour le moment !
   - CELib.GetFromPercentage(percentage, effectif)
   - CELib.GetTextSize(text, font)
   - CELib.ServerInfo()
+  - CELib.GetDateTime()
  
