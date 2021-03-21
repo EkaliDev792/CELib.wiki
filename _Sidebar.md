@@ -38,3 +38,12 @@
 
 ![](https://i.gyazo.com/937d5312c9d3375b8b7f322b25a527dd.png)
 
+- local button = vgui.Create("CELib.Button", parent)
+  - Crée un frame
+   - local panel= vgui.Create("CELib.Frame")
+     - button:SetPos(10,50)
+     - button:SetText( "Txt de teste" )
+     - button:SetSize(200,50)
+
+![](https://i.gyazo.com/03c284655dddc678cbbbe9e6d986f805.gif)
+
