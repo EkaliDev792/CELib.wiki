@@ -14,7 +14,11 @@ Voici les différentes fonctions pour le moment !
 
 - VGUI
   - Frame : `local panel= vgui.Create("CELib.Frame")`
-    Utilitaire : `panel:SetShadowFrame(false)` , 
+    Utilitaire : `panel:SetShadowFrame(false)`
+
+
+  - Button : `local button = vgui.Create("CELib.Button", parent)`
+    Utilitaire : (BIENTOT)
 
 
  
