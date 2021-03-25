@@ -42,7 +42,10 @@ Voici les différentes fonctions pour le moment !
   - Color Picker : `local color = vgui.Create("CELib.ColorPicker",parent)`
     Utilitaire : (BIENTOT)
 
-  - DComboBox :    `local combo = vgui.Create("CELib.Combobox",parent)`
+  - ComboBox :    `local combo = vgui.Create("CELib.Combobox",parent)`
     Utilitaire : (BIENTOT)
+
+   - CheckBox :    `local checkbox = vgui.Create("CELib.CheckBox",parent)`
+    Utilitaire :   `checkbox:SetCheckColor(Color(255,255,255))`
 
  
