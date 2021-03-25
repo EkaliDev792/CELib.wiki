@@ -130,6 +130,16 @@
 
 ![](https://i.gyazo.com/e259b63607f3736ab801b7190cec6786.gif)
 
+- local checkbox = vgui.Create("CELib.CheckBox",parent)
+  - Crée un CheckBox
+      - checkbox:SetPos(125,125)
+      - checkbox:SetValue( false )
+      - checkbox:SetCheckColor(Color(255,255,255))
+
+
+![](https://i.gyazo.com/a111f4305fb05be56cf36b95aa65ed95.gif)
+
+
 # ## Facilitation du développement
  - CELib.DownloadMaterialURL(...)
    - Permet de télécharger côté client un material et le stocké dans un fichier
